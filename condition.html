@@ -1,0 +1,41 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1><u>Conditional Statement</u></h1>
+    <label for="age">Age</label>
+    <input type="text" name="age" id="age"/>
+<br />
+<br />
+
+
+    <button onclick="check()">check</button>  
+<div>
+    <p id="result"></p>
+</div>  
+
+<script>
+    function check() {
+        let age = Number(document.getElementById("age").value);
+
+        if (age > 18) {
+        console.log("votable");
+        document.getElementById("result").innerText = "votable";
+    }
+        else {
+        console.log("canot Votable");
+        document.getElementById("result").innerText = "canot Votable";
+    }
+   }
+
+
+
+    
+
+</script>
+</body>
+</html>

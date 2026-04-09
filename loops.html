@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Loops</h1>
+<h2>The for Loop</h2>
+
+<p id="demo"></p>
+
+<script>
+let text = "";
+
+for (let i = 0; i < 5; i++) {
+  text += "The number is " + i + "<br>";
+}
+
+document.getElementById("demo").innerHTML = text;
+
+
+
+for (let i = 0; i < 2; i++) {      // Outer loop
+    for (let j = 0; j < 3; j++) {  // Inner loop
+        console.log(i, j);
+    }
+}
+
+
+
+for (let i = 0; i < 3; i++) {
+    let row = "";
+    for (let j = 0; j < 3; j++) {
+        row += "* ";
+    }
+    console.log(row);
+}
+</script>
+
+</body>
+</html>
+
